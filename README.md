@@ -228,3 +228,7 @@ studybuddy/
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Author
+
+Nethmi Fernando 

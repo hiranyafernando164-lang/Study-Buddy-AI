@@ -205,7 +205,7 @@ Set `STUDYBUDDY_DB` to use a different database file. If you upgrade from the fi
 | Insights | `GET /plan/{uid}`, `/dashboard/{uid}`, `/analytics/{uid}` |
 | Reference | `GET /rules`, `GET /meta`, `POST /demo/{uid}` |
 
-## Project structure
+## 📁Project structure
 
 ```
 studybuddy/
@@ -229,6 +229,6 @@ studybuddy/
 
 MIT. See [LICENSE](LICENSE).
 
-## Author
+## 👨‍💻 Author
 
 Nethmi Fernando 
